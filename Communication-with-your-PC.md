@@ -1,0 +1,1 @@
+First, download Putty in your PC
